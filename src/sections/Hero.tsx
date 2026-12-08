@@ -4,12 +4,14 @@ import Button from '../components/Button';
 import aphrodite from '../assets/images/aphrodite.png'
 import hercules from '../assets/images/hercules.png'
 import folds from '../assets/images/folds.png'
+import hero1 from '../assets/images/hero1.png'
+import hero2 from '../assets/images/hero2.png'
 
 
 const Hero = () => {
   const [current, setCurrent] = useState<number>(0);
 
-  const slides = [aphrodite, hercules, folds];
+  const slides = [hero1, hero2, folds];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -27,10 +29,10 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="absolute inset-0 bg-linear-to-t from-[#020202]/40 via-transparent to-transparent z-10"/>
+      <div className="absolute inset-0 bg-linear-to-t from-transparent via-[#020202]/60 to-transparent z-10"/>
 
       <div
-        className={`relative h-[70svh] lg:h-screen w-full transition-opacity duration-2000 ease-linear `}
+        className={`relative h-[100svh] lg:h-screen w-full transition-opacity duration-2000 ease-linear `}
       >
         {slides.map((slide, index) => (
           <img
@@ -45,10 +47,10 @@ const Hero = () => {
       </div>
 
 
-      <div className='absolute inset-0 flex justify-end items-center flex-col mb-12 sm:mb-18 z-20'>
-        <h1 className='text-5xl sm:text-[80px] text-[#F2EFE9] font-normal text-center  leading-[0.98] sm:leading-[0.95] tracking-[-0.02em] sm:tracking-[-0.03em] mb-4 sm:mb-6 font-[Cormorant_Garamond]'>Sculpting Beyond Form</h1>
-        <p className='max-w-md text-center text-[#F2EFE9]/80 mb-7 sm:mb-9'>An&nbsp;exploration of&nbsp;material, form and space through the&nbsp;timeless art of&nbsp;sculpture.</p>
-        <Button size='sm' text='Collection' href='/collection'/>
+      <div className='absolute inset-0 flex justify-center items-center flex-col z-20'>
+        <h1 className='text-5xl sm:text-[96px] text-[#F2EFE9] font-normal text-center leading-[0.98] sm:leading-[0.95] tracking-[-0.02em] sm:tracking-[-0.03em] mb-4 sm:mb-6 font-[Cormorant_Garamond]'>The Art<br/>of Classical Sculpture</h1>
+        {/*<p className='max-w-md text-center text-[#F2EFE9]/80 mb-7 sm:mb-9'>An&nbsp;exploration of&nbsp;material, form and space through the&nbsp;timeless art of&nbsp;sculpture.</p>*/}
+        {/*<Button size='sm' text='Collection' href='/collection'/>*/}
       </div>
     </section>
   );
