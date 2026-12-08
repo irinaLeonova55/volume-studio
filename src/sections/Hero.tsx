@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import Button from '../components/Button';
+/*import Button from '../components/Button';
 
 import aphrodite from '../assets/images/aphrodite.png'
-import hercules from '../assets/images/hercules.png'
+import hercules from '../assets/images/hercules.png'*/
 import folds from '../assets/images/folds.png'
 import hero1 from '../assets/images/hero1.png'
 import hero2 from '../assets/images/hero2.png'
