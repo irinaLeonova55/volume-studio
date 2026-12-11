@@ -48,7 +48,7 @@ const Hero = () => {
 
 
       <div className='absolute inset-0 flex justify-center items-center flex-col z-20'>
-        <h1 className='text-5xl sm:text-[96px] text-[#F2EFE9] font-normal text-center leading-[0.98] sm:leading-[0.95] tracking-[-0.02em] sm:tracking-[-0.03em] mb-4 sm:mb-6 font-[Cormorant_Garamond]'>The Art<br/>of Classical Sculpture</h1>
+        <h1 className='text-5xl sm:text-[96px] text-[#F2EFE9] font-medium text-center leading-[1.02] sm:leading-none tracking-[-0.005em] sm:tracking-[-0.015em] font-[Cormorant_Garamond]'>The Art<br/>of Marble Sculpture</h1>
         {/*<p className='max-w-md text-center text-[#F2EFE9]/80 mb-7 sm:mb-9'>An&nbsp;exploration of&nbsp;material, form and space through the&nbsp;timeless art of&nbsp;sculpture.</p>*/}
         {/*<Button size='sm' text='Collection' href='/collection'/>*/}
       </div>
