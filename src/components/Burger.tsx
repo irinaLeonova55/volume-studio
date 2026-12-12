@@ -1,4 +1,4 @@
-import {Menu} from 'lucide-react'
+import { X } from 'lucide-react';
 import Navbar from './Navbar';
 
 interface BurgerProps {
@@ -22,7 +22,7 @@ const Burger = ({ onClose, isBurger }: BurgerProps) => {
             V
           </span>
           <button onClick={onClose} className="cursor-pointer">
-            <Menu strokeWidth={1.25} className="w-8 h-auto text-[#F2EFE9]" />
+            <X strokeWidth={1.25} className='w-6 text-[#A8A29C]'/>
           </button>
         </div>
         <Navbar extrastyle="flex-col gap-6" onClick={onClose} />
